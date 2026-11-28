@@ -38,6 +38,8 @@ img{max-width:100%}
 .pill{font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px;background:#FFFFFF;color:#1B2233;border:1.5px solid #C9BEA6}
 .pill[aria-pressed="true"]{background:var(--accent);color:#FFFFFF;border-color:var(--accent)}
 #reqDone:not([hidden]){display:flex}
+.news-item summary::-webkit-details-marker{display:none}
+.news-item[open] .news-toggle{display:none}
 </style>
 </head>
 <body>
@@ -89,10 +91,10 @@ img{max-width:100%}
 
 <!-- Event banner -->
 <section aria-label="出展情報" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 24px">
-<a href="#news" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; background: #1B2233; color: #F6F1E7; text-decoration: none; padding: 20px 28px; border-radius: 12px">
+<a href="#event" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; background: #1B2233; color: #F6F1E7; text-decoration: none; padding: 20px 28px; border-radius: 12px">
 <span style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
 <span style="font-family: 'DotGothic16', monospace; font-size: 13px; background: #D9A63A; color: #1B2233; padding: 4px 10px; border-radius: 4px">EVENT</span>
-<span style="font-weight: 700">2026.12.26　大阪ゲームダンジョン2 に出展します</span>
+<span style="font-weight: 700">2026.12.26（土）　大阪ゲームダンジョン2 に出展します　ブース B-3</span>
 </span>
 <span style="font-size: 14px; color: #CFC6B2">『空地幻想の果てに』『夢見草の夜、君と』を展示 →</span>
 </a>
@@ -397,10 +399,43 @@ img{max-width:100%}
 <h2 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.4rem)">お知らせ</h2>
 </div>
 <ul style="margin: 0; padding: 0; list-style: none; border-top: 1px solid #E2D8C3">
+<li style="padding: 20px 0; border-bottom: 1px solid #E2D8C3">
+<details class="news-item">
+<summary style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 32px; cursor: pointer; list-style: none"><span style="font-family: 'DotGothic16', monospace; color: #5A6072; width: 120px">2026.11.29</span><span style="flex: 1 1 300px; color: #1B2233; font-weight: 700"><span style="display: inline-block; font-family: 'DotGothic16', monospace; font-size: 12px; font-weight: 400; background: #C8553D; color: #FFFFFF; padding: 1px 8px; border-radius: 4px; margin-right: 10px; vertical-align: 2px">NEW</span>大阪ゲームダンジョン2のブース番号が決まりました<span class="news-toggle" aria-hidden="true" style="margin-left: 8px; color: var(--accent); font-weight: 400; font-size: 13px">▼ 詳しく見る</span></span></summary>
+<div style="margin: 16px 0 4px; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 12px; display: flex; flex-direction: column; gap: 10px; color: #3A4152; line-height: 1.9">
+<p style="margin: 0">12月26日（土）開催の「大阪ゲームダンジョン2」で、【羽根いろの記憶】のブース番号がB-3に決まりました。</p>
+<p style="margin: 0">ブースでは知花芹菜作『夢見草の夜、君と』と、季都碧音作『空地幻想の果てに』の試遊版を遊んでいただけます。</p>
+<p style="margin: 0">試遊してくださった方には描き下ろしミニキャラシールを、その場でSteamのウィッシュリストに登録してくださった方（すでに登録済みの方は、その画面をお見せください）にはアクリルキーホルダーをプレゼントします。</p>
+<p style="margin: 0">それぞれのゲーム独自のものがございますので、ぜひ両方、またはお好きな方だけでも遊びに来てください。</p>
+<p style="margin: 0">当日は、B-3のブースでお待ちしています。</p>
+<p style="margin: 0"><a href="#event">イベント出展の詳細を見る →</a></p>
+</div>
+</details>
+</li>
 <li style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 20px 0; border-bottom: 1px solid #E2D8C3"><span style="font-family: 'DotGothic16', monospace; color: #5A6072; width: 120px">2026.11.11</span><span style="color: #1B2233; flex: 1 1 300px">羽根いろの記憶の新公式サイトを開設しました</span></li>
 <li style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 20px 0; border-bottom: 1px solid #E2D8C3"><span style="font-family: 'DotGothic16', monospace; color: #5A6072; width: 120px">2026.10.30</span><a href="https://store.steampowered.com/app/4115570/" target="_blank" rel="noopener" style="color: #1B2233; flex: 1 1 300px">『夢見草の夜、君と』Steamストアページを公開しました</a></li>
 <li style="display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 20px 0; border-bottom: 1px solid #E2D8C3"><span style="font-family: 'DotGothic16', monospace; color: #5A6072; width: 120px">2026.06.29</span><span style="color: #1B2233; flex: 1 1 300px">大阪ゲームダンジョン2（2026.12.26開催）に『空地幻想の果てに』『夢見草の夜、君と』の出展が決定しました</span></li>
 </ul>
+
+<div id="event" style="margin-top: 56px; scroll-margin-top: 24px">
+<h3 style="margin: 0 0 20px; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: clamp(1.4rem, 2.4vw, 1.8rem)">イベント出展</h3>
+<article style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 16px; overflow: hidden">
+<div style="background: #1B2233; color: #F6F1E7; padding: 20px clamp(18px, 4vw, 28px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<h4 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: clamp(1.2rem, 2.2vw, 1.5rem)">大阪ゲームダンジョン2</h4>
+<span style="font-family: 'DotGothic16', monospace; background: #D9A63A; color: #1B2233; padding: 4px 12px; border-radius: 4px">ブース B-3</span>
+</div>
+<div style="padding: 8px clamp(18px, 4vw, 28px) 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 8px 48px">
+<div>
+<dl style="margin: 0"><div style="display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E2D8C3"><dt style="font-weight: 700; color: #1B2233">日時</dt><dd style="margin: 0; color: #3A4152">2026年12月26日（土）12:00〜17:00</dd></div><div style="display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E2D8C3"><dt style="font-weight: 700; color: #1B2233">会場</dt><dd style="margin: 0; color: #3A4152">マイドームおおさか 3階 展示ホールE・F（大阪・堺筋本町）<br><a href="https://www.mydome.jp/organizer/access/" target="_blank" rel="noopener">会場へのアクセス →</a></dd></div><div style="display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E2D8C3"><dt style="font-weight: 700; color: #1B2233">ブース</dt><dd style="margin: 0; color: #3A4152"><strong style="font-size: 20px; color: #C8553D; font-family: 'DotGothic16', monospace; font-weight: 400">B-3</strong></dd></div><div style="display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E2D8C3"><dt style="font-weight: 700; color: #1B2233">前売り券</dt><dd style="margin: 0; color: #3A4152">2026年11月26日（木）販売開始</dd></div><div style="display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid #E2D8C3"><dt style="font-weight: 700; color: #1B2233">料金</dt><dd style="margin: 0; color: #3A4152">一般チケット：1,000円（税込）<br>ビジネスチケット：2,000円（税込）</dd></div></dl>
+<ul style="margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; color: #5A6072; display: flex; flex-direction: column; gap: 4px"><li>※18歳以下は終日無料、小学生以下は保護者同伴が必須</li><li>※16:00以降の入場は無料</li></ul>
+</div>
+<div style="padding-top: 12px">
+<p style="margin: 0 0 12px; font-weight: 700; color: #1B2233">ブースでの試遊・プレゼント</p>
+<ul style="margin: 0; padding-left: 1.2em; color: #3A4152; line-height: 1.9; display: flex; flex-direction: column; gap: 6px"><li>ブースで乙女ゲーム『夢見草の夜、君と』と、3D王道ファンタジーアクションJRPG『空地幻想の果てに』の試遊版を遊んでいただけます。</li><li>試遊してくださった方に、描き下ろしミニキャラシールをプレゼントします。</li><li>その場でウィッシュリストに登録していただいた方には、アクリルキーホルダーのプレゼントもあります。</li><li>すでにウィッシュリストに登録していただいている方は、その画面を見せていただければアクリルキーホルダーをプレゼントいたします。</li></ul>
+</div>
+</div>
+</article>
+</div>
 </section>
 
 <!-- ===== Footer ===== -->
