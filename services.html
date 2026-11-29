@@ -39,6 +39,10 @@ img{max-width:100%}
 #reqDone:not([hidden]){display:flex}
 .news-item summary::-webkit-details-marker{display:none}
 .news-item[open] .news-toggle{display:none}
+.price-list{margin:4px 0 0;display:flex;flex-direction:column;border-top:1px dashed #E2D8C3}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px dashed #E2D8C3}
+.price-row dt{font-size:14px;font-weight:700;color:#1B2233}
+.price-row dd{margin:0;font-weight:800;white-space:nowrap;color:#1B2233}
 </style>
 </head>
 <body>
@@ -74,54 +78,92 @@ img{max-width:100%}
 <h2 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.4rem)">できること・ご依頼メニュー</h2>
 </div>
 <p style="margin: 0 0 12px; display: inline-flex; align-items: center; gap: 8px; background: #1B2233; color: #F6F1E7; font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 999px">つくれるもの：音楽以外ぜんぶ</p>
-<p style="margin: 0 0 40px; color: #3A4152; max-width: 44em">六つの羽根の色は、六つの専門分野。音楽以外のゲーム制作は、すべてチームの中でつくれます。単品のご依頼も、キャラクターデザインから3Dモデル・モーションまでの一括制作も承ります。</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
-
+<p style="margin: 0 0 40px; color: #3A4152; max-width: 44em">六つの羽根の色は、六つの専門分野。音楽以外のゲーム制作は、すべてチームの中でつくれます。単品のご依頼も、二人での一括制作も承ります。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px">
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #3B4F8C">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3B4F8C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"></path><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"></path></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">シナリオ・世界観設定</h3>
-<p style="margin: 0; font-size: 14px; color: #3A4152">ゲームシナリオ、キャラクター設定、世界観・用語集づくり。色に意味を持たせる配色設計も。</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥10,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 2週間〜</span></p>
+<p style="margin: 0; font-size: 14px; color: #3A4152">ゲームシナリオ、キャラクター設定、世界観・用語集づくり。漫画風の掛け合いが得意です。</p>
+<dl class="price-list"><div class="price-row"><dt>ゲームシナリオ<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">5万字で ¥50,000〜</span></dt><dd>1文字 ¥1〜</dd></div><div class="price-row"><dt>世界観・キャラクター設定</dt><dd>¥10,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 2週間〜</p>
 </div>
-
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #2E7D7A">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E7D7A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"></path><path d="M3 7l9 5 9-5"></path><path d="M12 12v10"></path></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">キャラクター3Dモデル</h3>
-<p style="margin: 0; font-size: 14px; color: #3A4152">VRoid・Blenderでの制作。手描きテクスチャ、VTuber向けモデル、ゲーム用ローポリモデル。</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥40,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 1ヶ月〜</span></p>
+<p style="margin: 0; font-size: 14px; color: #3A4152">VRoid・Blenderでの制作。テクスチャはすべて手描き。衣装や紋章のデザインから対応します。</p>
+<dl class="price-list"><div class="price-row"><dt>VRoidモデル</dt><dd>¥60,000〜</dd></div><div class="price-row"><dt>キャラクターデザインから</dt><dd>＋¥20,000〜</dd></div><div class="price-row"><dt>VRoidベースのモンスター改造<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">枝の追加・メッシュの変形など</span></dt><dd>¥100,000〜</dd></div><div class="price-row"><dt>フルスクラッチ（動物・マスコット）<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">造形・テクスチャ・リグ込み</span></dt><dd>¥150,000〜</dd></div><div class="price-row"><dt>表情差分（フルスクラッチ）</dt><dd>＋¥20,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 12px; color: #5A6072">※人型のフルスクラッチは現在受け付けていません。</p><p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 1ヶ月〜</p>
 </div>
-
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #D98A9A">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#B5596B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">イラスト</h3>
-<p style="margin: 0; font-size: 14px; color: #3A4152">キャラクターデザイン、立ち絵、一枚絵。（漫画のご依頼は受け付けていません）</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥15,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 2〜3週間</span></p>
+<p style="margin: 0; font-size: 14px; color: #3A4152">キャラクターデザイン、立ち絵、一枚絵、キービジュアル。</p>
+<dl class="price-list"><div class="price-row"><dt>キャラデザ込み立ち絵</dt><dd>¥40,000〜</dd></div><div class="price-row"><dt>表情差分</dt><dd>＋¥3,000〜 / 1つ</dd></div><div class="price-row"><dt>顔芸差分</dt><dd>＋¥5,000〜 / 1つ</dd></div><div class="price-row"><dt>一枚絵（キャラ1人＋背景）</dt><dd>¥50,000〜</dd></div><div class="price-row"><dt>キービジュアル<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">キャラ数・描き込み量で変動</span></dt><dd>¥100,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 12px; color: #5A6072">※漫画のご依頼は受け付けていません。</p><p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 2〜3週間</p>
 </div>
-
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #D9A63A">
 <svg width="32" height="32" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><rect x="3" y="0" width="2" height="1" fill="#B0841F"></rect><rect x="2" y="1" width="4" height="1" fill="#B0841F"></rect><rect x="1" y="2" width="6" height="2" fill="#D9A63A"></rect><rect x="1" y="4" width="6" height="1" fill="#B0841F"></rect><rect x="2" y="5" width="4" height="1" fill="#D9A63A"></rect><rect x="3" y="6" width="2" height="2" fill="#8A6516"></rect></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">ドット絵</h3>
-<p style="margin: 0; font-size: 14px; color: #3A4152">キャラクタードット、アイコン、マップチップ。商用案件の継続実績あり。</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥3,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 1週間〜</span></p>
+<p style="margin: 0; font-size: 14px; color: #3A4152">キャラクタードット、小物、アイコン、マップチップ。商用案件の継続実績あり。</p>
+<dl class="price-list"><div class="price-row"><dt>ドット絵キャラ</dt><dd>1体 ¥10,000〜</dd></div><div class="price-row"><dt>小物（乗り物など）</dt><dd>1方向 ¥1,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 12px; color: #5A6072">※アイコン・マップチップはご相談ください。</p><p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 1週間〜</p>
 </div>
-
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #7A5BA6">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7A5BA6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">ロゴ・UIデザイン</h3>
 <p style="margin: 0; font-size: 14px; color: #3A4152">タイトルロゴ、チームロゴ、ゲームUI・メニュー画面のデザイン。</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥20,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 2〜3週間</span></p>
+<dl class="price-list"><div class="price-row"><dt>サークル・チームロゴ</dt><dd>¥20,000〜</dd></div><div class="price-row"><dt>タイトルロゴ</dt><dd>¥30,000〜</dd></div><div class="price-row"><dt>装飾・イラスト入りタイトルロゴ</dt><dd>¥50,000〜</dd></div><div class="price-row"><dt>UI画面デザイン<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">タイトル画面など装飾の多い画面は ¥30,000〜</span></dt><dd>1画面 ¥15,000〜</dd></div><div class="price-row"><dt>UI一式<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">8〜10画面・ボタン差分（通常・ホバー・押下）込み</span></dt><dd>¥200,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 12px; color: #5A6072">※ゲームエンジン・ツールへの組み込みは別料金のオプションです。</p><p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 2〜3週間</p>
 </div>
-
 <div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #C8553D">
 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8553D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"></path></svg>
 <h3 style="margin: 0; font-size: 19px; font-weight: 700">モーション・VFX</h3>
 <p style="margin: 0; font-size: 14px; color: #3A4152">キャラクターモーション、ダンス動画、エフェクト、トゥーンシェーダー調整。</p>
-<p style="margin: auto 0 0; padding-top: 8px; font-weight: 700">¥10,000〜　<span style="font-weight: 400; font-size: 13px; color: #5A6072">納期目安 2週間〜</span></p>
+<dl class="price-list"><div class="price-row"><dt>キャラクターモーション</dt><dd>1本 ¥30,000〜</dd></div><div class="price-row"><dt>エフェクト・シェーダー調整</dt><dd>¥10,000〜</dd></div></dl>
+<p style="margin: 0; font-size: 13px; color: #5A6072">納期目安 2週間〜</p>
+</div>
+</div>
+<div style="margin: 72px 0 0">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; font-weight: 700; color: var(--accent)">TEAM PACKAGE</p>
+<h2 style="margin: 8px 0 12px; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 2rem)">二人での一括制作</h2>
+<p style="margin: 0 0 28px; color: #3A4152; max-width: 44em">シナリオから絵・3D・UIまで、二人だけで世界観をそろえてつくれます。ばらばらに外注するより、キャラクターも画面もずれのない一本に仕上がります。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #D98A9A">
+<p style="margin: 0; font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: 0.15em; color: #D98A9A">PACK 1</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-size: 21px; font-weight: 800">ノベルゲーム素材一式</h3>
+<p style="margin: 0; font-size: 26px; font-weight: 800; color: #1B2233">¥700,000〜</p>
+<ul style="margin: 4px 0 0; padding-left: 1.2em; font-size: 14px; color: #3A4152; display: flex; flex-direction: column; gap: 4px"><li>立ち絵3人（表情差分5つずつ込み）</li><li>スチル（一枚絵）5枚</li><li>タイトルロゴ</li><li>UI一式</li><li>シナリオ（5万字程度）</li></ul>
+<p style="margin: auto 0 0; padding-top: 8px; font-size: 13px; color: #5A6072">一つずつ頼むより約1割お得です。</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #2E7D7A">
+<p style="margin: 0; font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: 0.15em; color: #2E7D7A">PACK 2</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-size: 21px; font-weight: 800">3Dキャラクターセット</h3>
+<p style="margin: 0; font-size: 26px; font-weight: 800; color: #1B2233">1体 ¥150,000〜</p>
+<ul style="margin: 4px 0 0; padding-left: 1.2em; font-size: 14px; color: #3A4152; display: flex; flex-direction: column; gap: 4px"><li>キャラクターデザイン・立ち絵</li><li>VRoidモデル化（手描きテクスチャ）</li><li>表情差分</li><li>モーションは1本ごとのオプション</li></ul>
+<p style="margin: auto 0 0; padding-top: 8px; font-size: 13px; color: #5A6072">2D立ち絵と3Dモデルを同じ二人で作るので、絵と3Dがずれません。</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #3B4F8C">
+<p style="margin: 0; font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: 0.15em; color: #3B4F8C">PACK 3</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-size: 21px; font-weight: 800">ゲームまるごと開発</h3>
+<p style="margin: 0; font-size: 26px; font-weight: 800; color: #1B2233">¥2,000,000〜</p>
+<ul style="margin: 4px 0 0; padding-left: 1.2em; font-size: 14px; color: #3A4152; display: flex; flex-direction: column; gap: 4px"><li>シナリオ、2D、3D、ドット絵</li><li>ロゴ、UI</li><li>ゲームへの実装まで</li><li>要お見積り</li></ul>
+<p style="margin: auto 0 0; padding-top: 8px; font-size: 13px; color: #5A6072">音楽はつくれないため、ご用意いただくか、外注費を上乗せしてお見積りします。</p>
+</div>
+</div>
+<div style="margin-top: 24px; background: #FFFFFF; border: 1px solid #E2D8C3; border-radius: 14px; padding: 20px 28px"><dl class="price-list" style="margin: 0; border-top: 0"><div class="price-row" style="border-bottom: 0"><dt>デザイン＋VRoidモデル 一貫制作<span style="display: block; font-size: 12px; color: #5A6072; font-weight: 400">立ち絵とモデルを別々に頼むより約1割お得</span></dt><dd>¥100,000〜</dd></div></dl></div>
+</div>
+<div style="margin: 48px 0 0; background: #EFE7D6; border-radius: 14px; padding: 24px 28px">
+<h3 style="margin: 0 0 10px; font-size: 17px; font-weight: 700">料金について</h3>
+<ul style="margin: 0; padding-left: 1.2em; font-size: 14px; color: #3A4152; display: flex; flex-direction: column; gap: 6px">
+<li>表示価格は<strong>個人様からのご依頼の目安（税込）</strong>です。内容・ボリュームにより別途お見積りします。</li>
+<li>企業様・法人様からのご依頼は、表示価格の<strong>1.5〜2倍</strong>が目安です。</li>
+<li>お急ぎの場合は、特急料金（通常料金の<strong>1.5〜2倍</strong>）で対応できる場合があります。</li>
+<li>制作物の範囲（人数・枚数・画面数）と修正回数の上限は、お見積り時に決めてからお受けします。</li>
+<li>高額のご依頼は、着手金（30〜50%）と納品時のお支払いに分けてお願いしています。</li>
+</ul>
 </div>
 
-</div>
-<p style="margin: 24px 0 0; font-size: 13px; color: #5A6072">※表示は個人・非商用でのご依頼の目安（税込）です。商用利用・内容・ボリュームにより別途お見積りします。</p>
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px"><div style="background: #1B2233; color: #F6F1E7; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div style="margin: 24px 0 0; padding: 0 0 48px"><div style="background: #1B2233; color: #F6F1E7; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <div><p style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: 22px">ご依頼・ご相談はこちら</p><p style="margin: 4px 0 0; color: #CFC6B2; font-size: 14px">内容が固まっていなくても大丈夫です。お見積りは無料です。</p></div>
 <a href="request.html" style="background: #F2C14E; color: #1B2233; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 700">ご依頼フォームへ →</a>
 </div></div>
